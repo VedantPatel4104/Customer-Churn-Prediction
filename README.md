@@ -1,89 +1,105 @@
 Customer Churn Prediction Using Machine Learning
+
+
 Project Overview
 
-This project analyses customer data and predicts whether a customer is likely to leave a telecommunications company.
-
-It uses Python, machine learning and an interactive Streamlit dashboard to understand customer behaviour and identify potential churn.
+This project analyzes customer data to predict whether a customer is likely to leave a telecommunications company. Built using Python, machine learning, and an interactive Streamlit dashboard, it provides actionable insights into customer behavior and helps identify potential churn risks early.
 
 Objectives
-Analyse customer churn patterns.
-Identify factors associated with customer churn.
-Perform data cleaning and exploratory data analysis.
-Train and compare multiple machine learning models.
-Predict customer churn using Random Forest.
-Build an interactive analytics and prediction dashboard.
+
+• Analyze customer churn patterns and trends.
+• Identify key factors associated with customer attrition.
+• Perform thorough data cleaning and exploratory data analysis (EDA).
+• Train & Compare multiple machine learning classification models.
+• Predict customer churn using the best-performing Random Forest model.
+• Build an interactive analytics and real-time prediction dashboard.
+
 Technologies Used
-Python
-Pandas and NumPy
-Matplotlib and Seaborn
-Scikit-learn
-XGBoost
-Plotly
-Streamlit
-Joblib
-Git and GitHub
+
+• Programming Language: Python
+• Data Manipulation & Analysis: Pandas, NumPy
+• Data Visualization: Matplotlib, Seaborn, Plotly
+• Machine Learning: Scikit-learn, XGBoost
+• Model Serialization: Joblib
+• Web Dashboard: Streamlit
+• Version Control: Git & GitHub
+
 Project Workflow
-Dataset understanding
-Data cleaning and preprocessing
-Exploratory Data Analysis
-Feature engineering
-Machine learning model development
-Model evaluation
-Feature importance analysis
-Interactive dashboard development
-Machine Learning Models
 
-The following models were trained and compared:
+1. Dataset Understanding: Exploring features, target variables, and data types.
+2. Data Cleaning & Preprocessing: Handling missing values, encoding categorical variables, and scaling features.
+3. Exploratory Data Analysis (EDA): Visualizing distributions and uncovering correlations with churn.
+4. Feature Engineering: Creating and selecting relevant features to improve model performance.
+5. Model Development: Training multiple classification algorithms.
+6. Model Evaluation: Comparing models using key classification metrics.
+7. Feature Importance Analysis: Identifying the primary drivers of customer churn.
+8. Dashboard Deployment: Building an interactive Streamlit application for visual analytics and live predictions.
 
-Logistic Regression
-Decision Tree
-Random Forest
-XGBoost
+Machine Learning Models & Performance
 
-Random Forest was selected based on its F1-score.
+The following classification models were trained and evaluated:
+• Logistic Regression
+• Decision Tree
+• Random Forest (Selected as the final model based on its F1-score)
+• XGBoost
 
-Model Performance
-Metric	Result
-Accuracy	76.58%
-Precision	54.25%
-Recall	75.13%
-F1-score	63.00%
-ROC-AUC	84.97%
+Random Forest Performance Metrics
+
+
+Metric	Score
+Accuracy
+	76.58%
+Precision
+	54.25%
+Recall
+	75.13%
+F1-Score
+	63.00%
+ROC-AUC
+	84.97%
+
+
 Dashboard Features
-Customer overview and statistics
-Customer churn distribution
-Contract analysis
-Payment method analysis
-Customer behaviour visualizations
-Individual customer churn prediction
-Project Structure
-text
-customer-churn-prediction/
-├── app/
-│   └── app.py
-├── data/
-│   ├── raw/
-│   └── processed/
-├── models/
-│   └── best_model.joblib
-├── notebooks/
-├── reports/
-│   └── figures/
-├── requirements.txt
-└── README.md
 
-How to Run
-Clone the repository.
-Create and activate a Python virtual environment.
-Install dependencies using pip install -r requirements.txt.
-Run the application:
-bash
+• Customer Overview: High-level KPIs and summary statistics.
+• Churn Distribution: Visual breakdown of retained vs. churned customers.
+• Contract & Payment Analysis: Insights into how contract types and payment methods impact churn.
+• Customer Behavior Visualizations: Interactive charts exploring tenure, monthly charges, and service usage.
+• Individual Churn Prediction: Real-time prediction tool allowing users to input customer details and assess churn probability.
+
+Project Structure
+
+Show Code
+Download diagram SVG
+
+How to Run Locally
+
+1. Clone the repository:bash
+git clone https://github.com
+cd customer-churn-prediction
+Use code with caution.
+2. Create and activate a virtual environment:
+	• Windows:bash
+python -m venv venv
+venv\Scripts\activate
+Use code with caution.
+	• macOS/Linux:bash
+python3 -m venv venv
+source venv/bin/activate
+Use code with caution.
+3. Install the required dependencies:bash
+pip install -r requirements.txt
+Use code with caution.
+4. Run the Streamlit application:bash
 streamlit run app/app.py
+Use code with caution.
 
 Limitations
-The model is trained on a single telecom customer dataset.
-Predictions are estimates and are not guaranteed outcomes.
-Model performance may change on new customer populations.
+
+• The model is trained on a single telecommunications customer dataset, which may limit generalizability across different regions or industries.
+• Predictions represent statistical probabilities rather than guaranteed outcomes.
+• Model performance may degrade over time if customer behavior shifts, requiring periodic retraining on new data.
+
 Conclusion
 
-This project demonstrates an end-to-end customer churn analysis and prediction workflow, combining data analysis, machine learning and interactive dashboard development.
+This project demonstrates an end-to-end machine learning workflow—from raw data exploration and model benchmarking to deploying an interactive business intelligence and prediction tool using Streamlit.
